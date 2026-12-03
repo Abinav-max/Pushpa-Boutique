@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html class="js" lang="en" data-theme="pushpa">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Search — PUSHPA — The Design Studio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/pushpa-favicon.svg">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('pushpa-theme') || 'pushpa';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/theme-pushpa.css">
+  <link rel="stylesheet" href="assets/css/component-list-menu.css">
+  <link rel="stylesheet" href="assets/css/component-search.css">
+  <link rel="stylesheet" href="assets/css/component-menu-drawer.css">
+  <link rel="stylesheet" href="assets/css/component-cart-notification.css">
+  <link rel="stylesheet" href="assets/css/component-cart-items.css">
+  <link rel="stylesheet" href="assets/css/component-price.css">
+  <link rel="stylesheet" href="assets/css/component-predictive-search.css">
+  <link rel="stylesheet" href="assets/css/component-card.css">
+  <link rel="stylesheet" href="assets/css/section-footer.css">
+  <link rel="stylesheet" href="assets/css/component-list-social.css">
+</head>
+<body class="gradient">
+  <div id="site-header-mount"></div>
+
+  <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+    <section class="subpage-hero">
+      <div class="page-width">
+        <h1 class="h1 subpage-hero__title">Search Studio Collection</h1>
+      </div>
+    </section>
+
+    <section class="page-width" style="padding-top:3.6rem;padding-bottom:5.6rem;">
+      <form id="search-page-form" style="max-width:54rem;margin:0 auto 2.4rem;display:flex;gap:1rem;flex-wrap:wrap;">
+        <div class="field">
+          <input id="search-page-input" class="search__input field__input" type="search" name="q" placeholder="Search">
+          <label class="field__label" for="search-page-input">Search kurtas, suits, kaftans, fabrics...</label>
+        </div>
+        <button type="submit" class="button button--primary">Search</button>
+      </form>
+      <p id="search-results-count" class="center caption-with-letter-spacing" style="margin-bottom:3.2rem;"></p>
+      <ul id="search-results-grid" class="grid product-grid contains-card contains-card--product contains-card--standard grid--4-col-desktop grid--2-col-tablet-down" role="list"></ul>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/cart-store.js"></script>
+  <script src="components/header.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="assets/js/global.js"></script>
+  <script src="assets/js/details-disclosure.js"></script>
+  <script src="assets/js/details-modal.js"></script>
+  <script src="assets/js/predictive-search.js"></script>
+  <script src="assets/js/cart-notification.js"></script>
+  <script src="assets/js/scripts.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

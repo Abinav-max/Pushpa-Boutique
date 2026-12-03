@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html class="js" lang="en" data-theme="pushpa">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>My Account &amp; Orders — PUSHPA — The Design Studio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/pushpa-favicon.svg">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('pushpa-theme') || 'pushpa';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/theme-pushpa.css">
+  <link rel="stylesheet" href="assets/css/component-list-menu.css">
+  <link rel="stylesheet" href="assets/css/component-search.css">
+  <link rel="stylesheet" href="assets/css/component-menu-drawer.css">
+  <link rel="stylesheet" href="assets/css/component-cart-notification.css">
+  <link rel="stylesheet" href="assets/css/component-cart-items.css">
+  <link rel="stylesheet" href="assets/css/component-price.css">
+  <link rel="stylesheet" href="assets/css/component-predictive-search.css">
+  <link rel="stylesheet" href="assets/css/component-card.css">
+  <link rel="stylesheet" href="assets/css/section-footer.css">
+  <link rel="stylesheet" href="assets/css/component-list-social.css">
+</head>
+<body class="gradient">
+  <div id="site-header-mount"></div>
+
+  <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+    <section class="subpage-hero">
+      <div class="page-width">
+        <h1 class="h1 subpage-hero__title">My Account &amp; Atelier Profile</h1>
+        <p class="subpage-hero__desc">Manage your personal profile, saved addresses, custom boutique measurements, wishlist, and order tracking.</p>
+      </div>
+    </section>
+
+    <section id="account-app-root" class="page-width account-shell" aria-live="polite">
+      <div class="center" style="padding:4rem 0;">
+        <p>Loading your atelier profile...</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/cart-store.js"></script>
+  <script src="components/header.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="assets/js/global.js"></script>
+  <script src="assets/js/details-disclosure.js"></script>
+  <script src="assets/js/details-modal.js"></script>
+  <script src="assets/js/predictive-search.js"></script>
+  <script src="assets/js/cart-notification.js"></script>
+  <script src="assets/js/scripts.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

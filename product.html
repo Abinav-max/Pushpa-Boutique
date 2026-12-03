@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html class="js" lang="en" data-theme="pushpa">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Product — PUSHPA — The Design Studio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/pushpa-favicon.svg">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('pushpa-theme') || 'pushpa';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/theme-pushpa.css">
+  <link rel="stylesheet" href="assets/css/component-list-menu.css">
+  <link rel="stylesheet" href="assets/css/component-search.css">
+  <link rel="stylesheet" href="assets/css/component-menu-drawer.css">
+  <link rel="stylesheet" href="assets/css/component-cart-notification.css">
+  <link rel="stylesheet" href="assets/css/component-cart-items.css">
+  <link rel="stylesheet" href="assets/css/component-price.css">
+  <link rel="stylesheet" href="assets/css/component-loading-overlay.css">
+  <link rel="stylesheet" href="assets/css/component-predictive-search.css">
+  <link rel="stylesheet" href="assets/css/component-card.css">
+  <link rel="stylesheet" href="assets/css/section-footer.css">
+  <link rel="stylesheet" href="assets/css/component-list-social.css">
+</head>
+<body class="gradient">
+  <div id="site-header-mount"></div>
+
+  <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+    <div id="product-detail-root" class="page-width">
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> &nbsp;/&nbsp;
+        <a href="collection.html?category=shop-all">Shop All</a> &nbsp;/&nbsp;
+        <span id="product-breadcrumb-title">Product</span>
+      </nav>
+
+      <section class="product-layout">
+        <div class="product-gallery">
+          <div class="product-gallery__main ratio" style="--ratio-percent: 150%;">
+            <img id="product-main-image" src="" alt="Product lookbook placeholder" width="720" height="1080" style="object-fit:cover;width:100%;height:100%;">
+          </div>
+          <div class="product-gallery__thumbs">
+            <button type="button" id="product-thumb-1" class="product-thumb-btn is-active" aria-label="View primary image">
+              <div class="ratio" style="--ratio-percent: 150%;"><img src="" alt="" style="object-fit:cover;width:100%;height:100%;"></div>
+            </button>
+            <button type="button" id="product-thumb-2" class="product-thumb-btn" aria-label="View detail image">
+              <div class="ratio" style="--ratio-percent: 150%;"><img src="" alt="" style="object-fit:cover;width:100%;height:100%;"></div>
+            </button>
+          </div>
+        </div>
+
+        <div class="product-info">
+          <p class="caption-with-letter-spacing" style="color:rgb(var(--color-pushpa-gold));margin-top:0;">PUSHPA — THE DESIGN STUDIO</p>
+          <h1 id="product-title" class="h1 product-info__title">Garment Title</h1>
+          <div class="product-info__price-row">
+            <div class="price"><span id="product-price" class="price-item price-item--regular">Rs. 0.00</span></div>
+            <span class="caption">(Inclusive of all taxes)</span>
+          </div>
+
+          <p id="product-description" style="margin-bottom:2.4rem;"></p>
+
+          <p class="caption-with-letter-spacing" style="margin-bottom:1.6rem;">
+            Shade: <strong id="product-color"></strong>
+          </p>
+
+          <fieldset class="variant-fieldset">
+            <legend>Select Size</legend>
+            <div id="product-size-options" class="variant-pills"></div>
+          </fieldset>
+
+          <div style="margin-bottom:2rem;">
+            <label for="product-quantity-input" class="caption-with-letter-spacing" style="display:block;margin-bottom:0.8rem;">Quantity</label>
+            <quantity-input class="quantity">
+              <button class="quantity__button" name="minus" type="button" aria-label="Decrease quantity">−</button>
+              <input class="quantity__input" id="product-quantity-input" type="number" name="quantity" min="1" max="20" value="1">
+              <button class="quantity__button" name="plus" type="button" aria-label="Increase quantity">+</button>
+            </quantity-input>
+          </div>
+
+          <div class="product-form__actions">
+            <button id="product-add-to-cart" type="button" class="button button--primary button--full-width">Add to bag</button>
+            <button id="product-wishlist-btn" type="button" class="button button--secondary button--full-width" data-wishlist-handle="" aria-pressed="false">Save to Wishlist ♡</button>
+            <a href="contact.html#appointments" class="button button--secondary button--full-width">Book Bespoke Fitting at Bangalore Studio</a>
+          </div>
+
+          <div id="product-form-status" class="form-feedback hidden" role="status"></div>
+
+          <div class="product-accordion">
+            <details open>
+              <summary>Fabric &amp; Craftsmanship <span>+</span></summary>
+              <div class="product-accordion__body" id="product-fabric"></div>
+            </details>
+            <details>
+              <summary>Wash &amp; Garment Care <span>+</span></summary>
+              <div class="product-accordion__body" id="product-care"></div>
+            </details>
+            <details>
+              <summary>Bangalore Studio Tailoring &amp; Shipping <span>+</span></summary>
+              <div class="product-accordion__body">
+                Complimentary pan-India shipping on orders above Rs. 9,999/-. Visit our Electronic City Phase 1 studio (#263, 3rd Cross Road, Celebrity Paradise Layout) for bespoke measurements and custom alterations.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section style="padding:2rem 0 6.4rem;">
+        <h2 class="h2 center" style="margin-bottom:3.2rem;">You May Also Like</h2>
+        <ul id="product-recommendations-grid" class="grid product-grid contains-card contains-card--product contains-card--standard grid--4-col-desktop grid--2-col-tablet-down" role="list"></ul>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/cart-store.js"></script>
+  <script src="components/header.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="assets/js/global.js"></script>
+  <script src="assets/js/details-disclosure.js"></script>
+  <script src="assets/js/details-modal.js"></script>
+  <script src="assets/js/predictive-search.js"></script>
+  <script src="assets/js/cart-notification.js"></script>
+  <script src="assets/js/scripts.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

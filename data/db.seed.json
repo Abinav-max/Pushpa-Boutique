@@ -1,0 +1,374 @@
+{
+  "studio": {
+    "brandName": "PUSHPA — The Design Studio",
+    "tagline": "CLOTHING THAT SPEAKS YOU",
+    "address": "#263, 3rd Cross Road, Celebrity Paradise Layout, Doddathoguru, Electronic City Phase 1, Bangalore - 560100",
+    "phone": "+91 80 4123 5601",
+    "email": "studio@pushpadesignstudio.com",
+    "freeShippingThreshold": 9999
+  },
+  "products": [
+    {
+      "id": "pds-01",
+      "handle": "lavanya-chanderi-suit",
+      "title": "Lavanya Chanderi Silk Suit",
+      "category": "ethnic-suits",
+      "tags": [
+        "best-seller",
+        "ethnic-suits"
+      ],
+      "price": 4495,
+      "compareAtPrice": 5200,
+      "available": true,
+      "badge": "Bestseller",
+      "fabric": "Pure Chanderi Silk-Cotton with Organza Dupatta",
+      "care": "Dry clean only. Steam press on low heat.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "Bespoke"
+      ],
+      "color": "Soft Lavender & Antique Gold",
+      "description": "Signature pastel lavender kurta paired with scalloped organza dupatta and tailored cigarette pants, finished with delicate zardozi neckline detailing."
+    },
+    {
+      "id": "pds-02",
+      "handle": "noor-plum-anarkali-set",
+      "title": "Noor Deep Plum Anarkali Set",
+      "category": "ethnic-suits",
+      "tags": [
+        "best-seller",
+        "ethnic-suits"
+      ],
+      "price": 4995,
+      "compareAtPrice": null,
+      "available": true,
+      "badge": null,
+      "fabric": "Mulmul-lined Modal Silk",
+      "care": "Gentle hand wash cold or dry clean.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "Bespoke"
+      ],
+      "color": "Deep Plum Indigo",
+      "description": "Sixteen-kali flared Anarkali set crafted in rich plum indigo with muted gold gotta-patti border and sheer embroidered stole."
+    },
+    {
+      "id": "pds-03",
+      "handle": "meera-zari-heirloom-suit",
+      "title": "Meera Zari Heirloom Suit",
+      "category": "ethnic-suits",
+      "tags": [
+        "best-seller",
+        "ethnic-suits"
+      ],
+      "price": 5450,
+      "compareAtPrice": null,
+      "available": false,
+      "badge": "Sold out",
+      "fabric": "Handwoven Tissue Chanderi",
+      "care": "Dry clean strictly.",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "color": "Champagne Gold & Ivory",
+      "description": "Limited-edition atelier ethnic suit woven with antique gold zari motifs. Available for made-to-measure studio re-orders."
+    },
+    {
+      "id": "pds-04",
+      "handle": "kavya-muslin-long-kurta",
+      "title": "Kavya Muslin Long Kurta",
+      "category": "long-kurtis",
+      "tags": [
+        "trending",
+        "long-kurtis"
+      ],
+      "price": 2295,
+      "compareAtPrice": null,
+      "available": true,
+      "badge": null,
+      "fabric": "100% Handspun Cotton Muslin",
+      "care": "Gentle cold wash inside out.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "Wineberry & Lavender",
+      "description": "Fluid straight-cut long kurta with tonal pintucks, mother-of-pearl buttons, and breathable summer drape."
+    },
+    {
+      "id": "pds-05",
+      "handle": "aarna-embroidered-kaftan",
+      "title": "Aarna Embroidered Kaftan",
+      "category": "kaftans",
+      "tags": [
+        "trending",
+        "kaftans"
+      ],
+      "price": 2150,
+      "compareAtPrice": 2450,
+      "available": true,
+      "badge": null,
+      "fabric": "Soft Viscose Crepe & Resham Threadwork",
+      "care": "Gentle hand wash.",
+      "sizes": [
+        "Free Size (S–XL)",
+        "Petite",
+        "Bespoke"
+      ],
+      "color": "Iris Lavender",
+      "description": "Relaxed drawstring kaftan highlighted by botanical lavender threadwork along the V-neckline and kimono sleeves."
+    },
+    {
+      "id": "pds-06",
+      "handle": "tarini-cotton-resort-kaftan",
+      "title": "Tarini Cotton Resort Kaftan",
+      "category": "kaftans",
+      "tags": [
+        "trending",
+        "kaftans"
+      ],
+      "price": 1895,
+      "compareAtPrice": null,
+      "available": true,
+      "badge": null,
+      "fabric": "Jaipur Block-Printed Cambric Cotton",
+      "care": "Cold machine wash delicate.",
+      "sizes": [
+        "Free Size (S–XL)",
+        "Bespoke"
+      ],
+      "color": "Sage & Gold Print",
+      "description": "Breezy hand-block printed kaftan with adjustable waist tie and contrasting gold piping."
+    },
+    {
+      "id": "pds-07",
+      "handle": "vedika-botanical-long-kurta",
+      "title": "Vedika Botanical Long Kurta",
+      "category": "long-kurtis",
+      "tags": [
+        "trending",
+        "long-kurtis"
+      ],
+      "price": 2695,
+      "compareAtPrice": null,
+      "available": true,
+      "badge": null,
+      "fabric": "Linen-Cotton Blend",
+      "care": "Cold hand wash.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "Bespoke"
+      ],
+      "color": "Lilac Mist",
+      "description": "Architectural A-line kurta with botanical sleeve embroidery and concealed side pockets."
+    },
+    {
+      "id": "pds-08",
+      "handle": "ira-flared-midi-dress",
+      "title": "Ira Flared Handloom Dress",
+      "category": "dresses",
+      "tags": [
+        "dresses"
+      ],
+      "price": 3195,
+      "compareAtPrice": null,
+      "available": true,
+      "badge": "New",
+      "fabric": "Mangalgiri Handloom Cotton",
+      "care": "Gentle cold wash.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "Ivory & Gold Border",
+      "description": "Tiered midi dress featuring a tailored bodice, deep pockets, and subtle temple-border hem."
+    },
+    {
+      "id": "pds-09",
+      "handle": "sana-pleated-studio-dress",
+      "title": "Sana Pleated Studio Dress",
+      "category": "dresses",
+      "tags": [
+        "dresses"
+      ],
+      "price": 3450,
+      "compareAtPrice": null,
+      "available": true,
+      "badge": null,
+      "fabric": "Pure Mulberry Crepe",
+      "care": "Dry clean recommended.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "Bespoke"
+      ],
+      "color": "Deep Indigo Plum",
+      "description": "Knife-pleated Indo-western silhouette tailored for evening gatherings and gallery openings."
+    },
+    {
+      "id": "pds-10",
+      "handle": "diya-pintuck-short-kurti",
+      "title": "Diya Pintuck Short Kurti",
+      "category": "short-kurtis",
+      "tags": [
+        "short-kurtis"
+      ],
+      "price": 1595,
+      "compareAtPrice": null,
+      "available": true,
+      "badge": null,
+      "fabric": "60s Cambric Cotton",
+      "care": "Machine wash cold gentle.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "Crisp Off-White & Plum",
+      "description": "Everyday short kurti with vertical pintucks, rolled cuffs, and contrast plum loop buttons."
+    },
+    {
+      "id": "pds-11",
+      "handle": "anya-mirrorwork-short-kurti",
+      "title": "Anya Mirrorwork Short Kurti",
+      "category": "short-kurtis",
+      "tags": [
+        "short-kurtis"
+      ],
+      "price": 1795,
+      "compareAtPrice": null,
+      "available": true,
+      "badge": null,
+      "fabric": "Slub Cotton with Kutchi Mirror Accent",
+      "care": "Hand wash separately.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": "Dusty Lilac",
+      "description": "Pair effortlessly with denims or palazzos—elevated by hand-tacked mirrorwork along the placket."
+    },
+    {
+      "id": "pds-12",
+      "handle": "charvi-silk-blend-kurta",
+      "title": "Charvi Silk-Blend Long Kurta",
+      "category": "long-kurtis",
+      "tags": [
+        "long-kurtis"
+      ],
+      "price": 2950,
+      "compareAtPrice": null,
+      "available": true,
+      "badge": null,
+      "fabric": "Chanderi Viscose Blend",
+      "care": "Dry clean only.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "Bespoke"
+      ],
+      "color": "Muted Gold & Lavender",
+      "description": "Lustrous long kurta accented with fine zari tissue cuffs and breathable cotton mulmul lining."
+    }
+  ],
+  "collections": [
+    {
+      "slug": "ethnic-suits",
+      "title": "Ethnic Suits"
+    },
+    {
+      "slug": "long-kurtis",
+      "title": "Long Kurtas"
+    },
+    {
+      "slug": "short-kurtis",
+      "title": "Short Kurtis"
+    },
+    {
+      "slug": "kaftans",
+      "title": "Kaftans"
+    },
+    {
+      "slug": "dresses",
+      "title": "Dresses"
+    },
+    {
+      "slug": "best-seller",
+      "title": "Bestsellers"
+    },
+    {
+      "slug": "trending",
+      "title": "Trending Now"
+    },
+    {
+      "slug": "shop-all",
+      "title": "SHOP ALL"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "quote": "\"PUSHPA — The Design Studio is my go-to destination in Bangalore for bespoke ethnic wear. The fabric quality and finishing are extraordinary.\"",
+      "author": "Ananya Deshmukh",
+      "rating": 5
+    },
+    {
+      "id": "rev-2",
+      "quote": "\"Every kurta I ordered feels truly personal — clothing that speaks you in the truest sense, with breathable fabrics that last.\"",
+      "author": "Meenakshi Iyer",
+      "rating": 5
+    },
+    {
+      "id": "rev-3",
+      "quote": "\"Visited their Electronic City Phase 1 studio for custom suit alterations and the team was remarkably attentive and precise.\"",
+      "author": "Radhika Menon",
+      "rating": 5
+    },
+    {
+      "id": "rev-4",
+      "quote": "\"I gifted two Chanderi ethnic suits and a lavender kaftan for my sister's anniversary — the drape and embroidery stole the show.\"",
+      "author": "Zoya Merchant",
+      "rating": 5
+    },
+    {
+      "id": "rev-5",
+      "quote": "\"Picked up a short kurti and handloom dress for my wife. Elegant, understated, and wonderfully comfortable for all-day wear.\"",
+      "author": "Karthik Rao",
+      "rating": 5
+    }
+  ],
+  "carts": {},
+  "orders": [],
+  "inquiries": [],
+  "newsletter": [],
+  "users": [],
+  "sessions": {}
+}

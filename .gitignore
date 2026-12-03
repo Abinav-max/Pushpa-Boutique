@@ -1,0 +1,39 @@
+# Reference capture & third-party downloaded assets (kept local only)
+reference-site/
+DESIGN_SPEC.md
+
+# Runtime database containing local user sessions, carts, orders & test emails
+# (Auto-seeded on first run from data/db.seed.json)
+data/db.json
+data/*.db
+data/*.sqlite
+
+# Node.js dependencies & debug logs
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# OS & Editor metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# Build & coverage artifacts
+.cache/
+dist/
+build/
+coverage/

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html class="js" lang="en" data-theme="pushpa">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Collections — PUSHPA — The Design Studio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/pushpa-favicon.svg">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('pushpa-theme') || 'pushpa';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/theme-pushpa.css">
+  <link rel="stylesheet" href="assets/css/component-list-menu.css">
+  <link rel="stylesheet" href="assets/css/component-search.css">
+  <link rel="stylesheet" href="assets/css/component-menu-drawer.css">
+  <link rel="stylesheet" href="assets/css/component-cart-notification.css">
+  <link rel="stylesheet" href="assets/css/component-cart-items.css">
+  <link rel="stylesheet" href="assets/css/component-price.css">
+  <link rel="stylesheet" href="assets/css/component-loading-overlay.css">
+  <link rel="stylesheet" href="assets/css/component-predictive-search.css">
+  <link rel="stylesheet" href="assets/css/component-card.css">
+  <link rel="stylesheet" href="assets/css/template-collection.css">
+  <link rel="stylesheet" href="assets/css/section-footer.css">
+  <link rel="stylesheet" href="assets/css/component-list-social.css">
+</head>
+<body class="gradient">
+  <div id="site-header-mount"></div>
+
+  <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+    <section class="subpage-hero subpage-hero--collection">
+      <div class="page-width">
+        <h1 class="h1 subpage-hero__title" id="collection-title">Collections</h1>
+      </div>
+    </section>
+
+    <section class="page-width" style="padding-bottom:6.4rem;">
+      <div class="collection-toolbar collection-toolbar--facets">
+        <div class="collection-facets" aria-label="Filter products">
+          <span class="collection-toolbar__label">Filter:</span>
+
+          <details class="facet-disclosure" id="facet-price">
+            <summary class="facet-summary">
+              <span>Price</span>
+              <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor"></path></svg>
+            </summary>
+            <div class="facet-popover" role="region" aria-label="Filter by price">
+              <div class="facet-popover__head">
+                <span id="facet-price-max-note">The highest price is Rs. 5,450.00</span>
+                <button type="button" class="facet-reset-link" data-facet-reset="price">Reset</button>
+              </div>
+              <div class="facet-price-inputs">
+                <label class="facet-price-field">
+                  <span class="facet-currency">Rs.</span>
+                  <input type="number" id="facet-price-min" min="0" step="100" placeholder="From" aria-label="Minimum price">
+                </label>
+                <span class="facet-price-sep">–</span>
+                <label class="facet-price-field">
+                  <span class="facet-currency">Rs.</span>
+                  <input type="number" id="facet-price-max" min="0" step="100" placeholder="To" aria-label="Maximum price">
+                </label>
+              </div>
+              <label class="facet-check-row" style="margin-top:1.2rem;padding-top:1rem;border-top:1px solid rgba(var(--color-foreground),0.1);">
+                <input type="checkbox" id="collection-in-stock">
+                <span>In stock only</span>
+              </label>
+            </div>
+          </details>
+
+          <details class="facet-disclosure" id="facet-size">
+            <summary class="facet-summary">
+              <span>Size</span>
+              <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor"></path></svg>
+            </summary>
+            <div class="facet-popover" role="region" aria-label="Filter by size">
+              <div class="facet-popover__head">
+                <span id="facet-size-selected">0 selected</span>
+                <button type="button" class="facet-reset-link" data-facet-reset="size">Reset</button>
+              </div>
+              <div id="facet-size-options" class="facet-check-list"></div>
+            </div>
+          </details>
+
+          <details class="facet-disclosure" id="facet-color">
+            <summary class="facet-summary">
+              <span>Color</span>
+              <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor"></path></svg>
+            </summary>
+            <div class="facet-popover" role="region" aria-label="Filter by color">
+              <div class="facet-popover__head">
+                <span id="facet-color-selected">0 selected</span>
+                <button type="button" class="facet-reset-link" data-facet-reset="color">Reset</button>
+              </div>
+              <div id="facet-color-options" class="facet-check-list"></div>
+            </div>
+          </details>
+        </div>
+
+        <div class="collection-controls">
+          <label for="collection-sort" class="collection-toolbar__label">Sort by:</label>
+          <div class="select select--clean">
+            <select id="collection-sort" class="select__select" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price, low to high</option>
+              <option value="price-desc">Price, high to low</option>
+              <option value="title-asc">Alphabetically, A–Z</option>
+              <option value="title-desc">Alphabetically, Z–A</option>
+            </select>
+            <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor"></path></svg>
+          </div>
+          <span id="collection-count" class="collection-count-label"></span>
+        </div>
+      </div>
+
+      <div id="collection-active-facets" class="active-facets hidden" aria-live="polite"></div>
+
+      <ul id="collection-product-grid" class="grid product-grid contains-card contains-card--product contains-card--standard grid--4-col-desktop grid--2-col-tablet-down" role="list"></ul>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/cart-store.js"></script>
+  <script src="components/header.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="assets/js/global.js"></script>
+  <script src="assets/js/details-disclosure.js"></script>
+  <script src="assets/js/details-modal.js"></script>
+  <script src="assets/js/predictive-search.js"></script>
+  <script src="assets/js/cart-notification.js"></script>
+  <script src="assets/js/scripts.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

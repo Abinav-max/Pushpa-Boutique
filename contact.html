@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html class="js" lang="en" data-theme="pushpa">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact &amp; Studio Visit — PUSHPA — The Design Studio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/pushpa-favicon.svg">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('pushpa-theme') || 'pushpa';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/theme-pushpa.css">
+  <link rel="stylesheet" href="assets/css/component-list-menu.css">
+  <link rel="stylesheet" href="assets/css/component-search.css">
+  <link rel="stylesheet" href="assets/css/component-menu-drawer.css">
+  <link rel="stylesheet" href="assets/css/component-cart-notification.css">
+  <link rel="stylesheet" href="assets/css/component-cart-items.css">
+  <link rel="stylesheet" href="assets/css/component-price.css">
+  <link rel="stylesheet" href="assets/css/component-predictive-search.css">
+  <link rel="stylesheet" href="assets/css/section-footer.css">
+  <link rel="stylesheet" href="assets/css/component-list-social.css">
+</head>
+<body class="gradient">
+  <div id="site-header-mount"></div>
+
+  <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+    <section class="subpage-hero">
+      <div class="page-width">
+        <h1 class="h1 subpage-hero__title">Visit Our Bangalore Design Studio</h1>
+        <p class="subpage-hero__desc">Experience bespoke tailoring, fabric swatches, and personal styling in Electronic City Phase 1.</p>
+      </div>
+    </section>
+
+    <section class="page-width contact-grid">
+      <div>
+        <div class="address-plaque">
+          <div class="address-plaque__pin" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+          </div>
+          <h2 class="address-plaque__heading">OUR ADDRESS</h2>
+          <p style="font-size:1.65rem;line-height:1.7;margin:0;">
+            #263, 3rd Cross Road,<br>
+            Celebrity Paradise Layout,<br>
+            Doddathoguru,<br>
+            Electronic City Phase 1,<br>
+            Bangalore - 560100
+          </p>
+          <div style="margin-top:2.2rem;">
+            <a href="https://maps.google.com/?q=263+3rd+Cross+Road+Celebrity+Paradise+Layout+Doddathoguru+Electronic+City+Phase+1+Bangalore+560100" target="_blank" rel="noopener" class="button button--secondary">Open in Google Maps</a>
+          </div>
+        </div>
+
+        <div class="studio-form-card" style="margin-top:2.8rem;">
+          <h3 class="h3" style="margin-top:0;">Direct Studio Contact</h3>
+          <p><strong>Phone:</strong> <a href="tel:+918041235601" class="underlined-link">+91 80 4123 5601</a></p>
+          <p><strong>Email:</strong> <a href="mailto:studio@pushpadesignstudio.com" class="underlined-link">studio@pushpadesignstudio.com</a></p>
+          <p><strong>Studio Hours:</strong> Tuesday – Sunday, 10:30 AM – 8:00 PM (Mondays by appointment)</p>
+        </div>
+      </div>
+
+      <div id="appointments" class="studio-form-card">
+        <h2 class="h2" style="margin-top:0;">Book a Consultation or Send an Inquiry</h2>
+        <p style="margin-bottom:2rem;">Share your preferred visit date or bespoke garment inquiry and our stylists will get back to you.</p>
+        <form id="studio-contact-form" class="studio-form-grid">
+          <div class="field">
+            <input class="field__input" type="text" id="contact-name" name="name" placeholder="Your Name" required>
+            <label class="field__label" for="contact-name">Your Name</label>
+          </div>
+          <div class="field">
+            <input class="field__input" type="email" id="contact-email" name="email" placeholder="Email Address" required>
+            <label class="field__label" for="contact-email">Email Address</label>
+          </div>
+          <div class="field">
+            <input class="field__input" type="tel" id="contact-phone" name="phone" placeholder="Mobile Number">
+            <label class="field__label" for="contact-phone">Mobile Number</label>
+          </div>
+          <div class="field">
+            <input class="field__input" type="date" id="contact-date" name="visitDate" placeholder="Preferred Visit Date">
+            <label class="field__label" for="contact-date">Preferred Visit Date</label>
+          </div>
+          <div class="select">
+            <select class="select__select" name="interest" aria-label="Consultation Type">
+              <option value="Bespoke Consultation">Bespoke Design Consultation</option>
+              <option value="Bridal & Festive Trousseau">Bridal &amp; Festive Trousseau</option>
+              <option value="Custom Alterations">Custom Fit &amp; Alterations</option>
+              <option value="Order Inquiry">Online Order Inquiry</option>
+            </select>
+            <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor"></path></svg>
+          </div>
+          <div class="field">
+            <textarea class="field__input text-area" id="contact-message" name="message" placeholder="Tell us what you are looking for" required></textarea>
+            <label class="field__label" for="contact-message">Tell us about your outfit or appointment</label>
+          </div>
+          <button type="submit" class="button button--primary">Send Inquiry</button>
+        </form>
+        <div id="contact-form-feedback" class="form-feedback hidden" role="status"></div>
+      </div>
+    </section>
+
+    <section class="page-width studio-map-section" aria-label="Studio Location Map">
+      <div class="studio-map-card">
+        <div class="studio-map-header">
+          <div>
+            <p class="studio-map-eyebrow">Atelier Wayfinding · 12.8452° N, 77.6602° E</p>
+            <h2 class="h2" style="margin:0;">Find PUSHPA in Electronic City Phase 1</h2>
+          </div>
+          <div class="studio-map-actions">
+            <div class="studio-map-tabs" role="tablist" aria-label="Map view mode">
+              <button type="button" class="studio-map-tab is-active" data-map-tab="illustrated" aria-selected="true">Studio Map</button>
+              <button type="button" class="studio-map-tab" data-map-tab="live" aria-selected="false">Live Map</button>
+            </div>
+            <button type="button" class="filter-pill" id="copy-address-btn">Copy Address</button>
+            <a href="https://maps.google.com/?q=263+3rd+Cross+Road+Celebrity+Paradise+Layout+Doddathoguru+Electronic+City+Phase+1+Bangalore+560100" target="_blank" rel="noopener" class="button button--primary" style="min-height:3.8rem;padding:0 2rem;font-size:1.25rem;">Get Directions</a>
+          </div>
+        </div>
+
+        <div class="studio-map-stage">
+          <div id="map-panel-illustrated">
+            <svg class="studio-map-svg" viewBox="0 0 1120 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Architectural street map showing PUSHPA The Design Studio at #263, 3rd Cross Road, Celebrity Paradise Layout, Doddathoguru, Electronic City Phase 1, Bangalore 560100">
+              <defs>
+                <linearGradient id="mapBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FAF8FC"/>
+                  <stop offset="55%" stop-color="#F2EBF9"/>
+                  <stop offset="100%" stop-color="#E7DCF5"/>
+                </linearGradient>
+                <pattern id="mapGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+                  <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#2B194E" stroke-opacity="0.045" stroke-width="1"/>
+                </pattern>
+              </defs>
+
+              <rect width="1120" height="460" fill="url(#mapBg)"/>
+              <rect width="1120" height="460" fill="url(#mapGrid)"/>
+
+              <!-- District Park & Blocks -->
+              <rect x="76" y="54" width="230" height="122" rx="14" fill="#D8C8EC" fill-opacity="0.32" stroke="#2B194E" stroke-opacity="0.1"/>
+              <rect x="74" y="246" width="275" height="156" rx="14" fill="#D8C8EC" fill-opacity="0.28" stroke="#2B194E" stroke-opacity="0.1"/>
+              <rect x="394" y="72" width="380" height="292" rx="18" fill="#FAF8FC" fill-opacity="0.72" stroke="#B88B58" stroke-opacity="0.45" stroke-dasharray="6 5"/>
+              <text x="584" y="96" text-anchor="middle" fill="#B88B58" font-family="Montserrat, sans-serif" font-weight="700" font-size="12" letter-spacing="3">CELEBRITY PARADISE LAYOUT · DODDATHOGURU</text>
+
+              <!-- Hosur Road / NH-44 Highway -->
+              <path d="M 885 0 C 902 150, 922 300, 946 460" fill="none" stroke="#B88B58" stroke-width="20" stroke-opacity="0.28"/>
+              <path d="M 885 0 C 902 150, 922 300, 946 460" fill="none" stroke="#B88B58" stroke-width="2" stroke-dasharray="10 8"/>
+              <text x="936" y="138" fill="#2B194E" font-family="Montserrat, sans-serif" font-weight="700" font-size="11.5" transform="rotate(83 936 138)" letter-spacing="1.5">HOSUR RD · NH-44 EXPRESSWAY</text>
+
+              <!-- Neeladri Rd & Doddathoguru Main Rd -->
+              <path d="M 0 385 Q 450 375, 928 380 L 1120 382" fill="none" stroke="#2B194E" stroke-opacity="0.22" stroke-width="10" stroke-linecap="round"/>
+              <text x="200" y="370" fill="#2B194E" fill-opacity="0.72" font-family="Montserrat, sans-serif" font-weight="600" font-size="11" letter-spacing="1.4">NEELADRI ROAD</text>
+
+              <path d="M 358 0 L 358 460" fill="none" stroke="#2B194E" stroke-opacity="0.24" stroke-width="12"/>
+              <text x="342" y="218" fill="#2B194E" fill-opacity="0.75" font-family="Montserrat, sans-serif" font-weight="600" font-size="11" transform="rotate(-90 342 218)" letter-spacing="1.3">DODDATHOGURU MAIN RD</text>
+
+              <!-- 1st, 2nd & 3rd Cross Roads -->
+              <line x1="358" y1="146" x2="774" y2="146" stroke="#2B194E" stroke-opacity="0.18" stroke-width="6"/>
+              <text x="456" y="138" fill="#2B194E" fill-opacity="0.6" font-family="Montserrat, sans-serif" font-size="10.5">1st Cross Rd</text>
+
+              <line x1="358" y1="208" x2="774" y2="208" stroke="#2B194E" stroke-opacity="0.18" stroke-width="6"/>
+              <text x="456" y="200" fill="#2B194E" fill-opacity="0.6" font-family="Montserrat, sans-serif" font-size="10.5">2nd Cross Rd</text>
+
+              <line x1="358" y1="274" x2="898" y2="274" stroke="#B88B58" stroke-opacity="0.72" stroke-width="8" stroke-linecap="round"/>
+              <text x="470" y="261" fill="#2B194E" font-family="Montserrat, sans-serif" font-weight="700" font-size="11.5" letter-spacing="0.8">3RD CROSS ROAD (STUDIO ACCESS)</text>
+
+              <!-- Highlighted approach route line -->
+              <path id="map-route-path" d="M 914 274 L 588 274" fill="none" stroke="#2B194E" stroke-width="3.2" stroke-dasharray="6 5" stroke-opacity="0.78"/>
+
+              <!-- Neighboring Landmarks -->
+              <g transform="translate(888, 66)">
+                <circle r="7" fill="#FAF8FC" stroke="#2B194E" stroke-width="2.2"/>
+                <rect x="-132" y="-13" width="118" height="26" rx="13" fill="#FAF8FC" stroke="#2B194E" stroke-opacity="0.22"/>
+                <text x="-73" y="4" text-anchor="middle" fill="#2B194E" font-family="Montserrat, sans-serif" font-weight="600" font-size="10.5">Konappana Metro</text>
+              </g>
+
+              <g transform="translate(998, 274)">
+                <circle r="7" fill="#FAF8FC" stroke="#2B194E" stroke-width="2.2"/>
+                <rect x="-48" y="14" width="116" height="26" rx="13" fill="#FAF8FC" stroke="#2B194E" stroke-opacity="0.22"/>
+                <text x="10" y="31" text-anchor="middle" fill="#2B194E" font-family="Montserrat, sans-serif" font-weight="600" font-size="10.5">Infosys / Tech Park</text>
+              </g>
+
+              <g transform="translate(186, 212)">
+                <circle r="6" fill="#FAF8FC" stroke="#2B194E" stroke-width="2"/>
+                <rect x="-82" y="12" width="164" height="24" rx="12" fill="#FAF8FC" stroke="#2B194E" stroke-opacity="0.2"/>
+                <text x="0" y="28" text-anchor="middle" fill="#2B194E" font-family="Montserrat, sans-serif" font-weight="600" font-size="10">Doddathoguru Junction</text>
+              </g>
+
+              <!-- PUSHPA Studio Location Pin at #263, 3rd Cross Road -->
+              <g transform="translate(588, 274)">
+                <circle class="studio-map-pulse" r="24" fill="#B88B58" fill-opacity="0.32"/>
+                <circle r="15" fill="#2B194E" stroke="#B88B58" stroke-width="2.5"/>
+                <path d="M -3,-8 C -6,-7 -7,-4 -6,-1 C -5,2 -4,4 -5,7 C -2,8 2,8 5,7 C 4,4 5,2 6,-1 C 7,-4 6,-7 3,-8 Z" fill="#FAF8FC"/>
+                <g transform="translate(0, -56)">
+                  <rect x="-136" y="-26" width="272" height="58" rx="10" fill="#2B194E" stroke="#B88B58" stroke-width="1.5"/>
+                  <text x="0" y="-5" text-anchor="middle" fill="#FAF8FC" font-family="Cormorant Garamond, Georgia, serif" font-weight="700" font-size="18" letter-spacing="1.2">PUSHPA — The Design Studio</text>
+                  <text x="0" y="15" text-anchor="middle" fill="#D8C8EC" font-family="Montserrat, sans-serif" font-weight="600" font-size="10.5" letter-spacing="0.8">#263, 3rd Cross · Electronic City Phase 1</text>
+                </g>
+              </g>
+
+              <!-- Compass Rose -->
+              <g transform="translate(80, 392)" opacity="0.72">
+                <circle r="22" fill="#FAF8FC" stroke="#B88B58" stroke-width="1.2"/>
+                <path d="M 0,-15 L 4,-3 L 15,0 L 4,3 L 0,15 L -4,3 L -15,0 L -4,-3 Z" fill="#2B194E"/>
+                <text x="0" y="-26" text-anchor="middle" fill="#2B194E" font-family="Montserrat, sans-serif" font-weight="700" font-size="9">N</text>
+              </g>
+            </svg>
+          </div>
+
+          <div id="map-panel-live" class="studio-map-iframe-wrap hidden">
+            <iframe
+              id="studio-live-map-frame"
+              title="PUSHPA — The Design Studio Google Map Location"
+              data-src="https://maps.google.com/maps?q=Celebrity%20Paradise%20Layout%2C%20Doddathoguru%2C%20Electronic%20City%20Phase%201%2C%20Bangalore%20560100&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="studio-landmark-bar">
+          <div class="studio-landmark-pills" role="group" aria-label="Approach landmarks">
+            <button type="button" class="studio-landmark-pill is-active" data-route="M 914 274 L 588 274" data-note="From Hosur Road / NH-44 (~5 min): Take the Doddathoguru exit toward Celebrity Paradise Layout and turn onto 3rd Cross Road to reach Studio #263.">Via Hosur Rd (NH-44)</button>
+            <button type="button" class="studio-landmark-pill" data-route="M 888 66 L 898 274 L 588 274" data-note="From Konappana Agrahara Metro (~6 min): Head south toward Doddathoguru Cross, enter Celebrity Paradise Layout, and look for #263 on 3rd Cross Road.">Via Konappana Metro</button>
+            <button type="button" class="studio-landmark-pill" data-route="M 186 212 L 358 212 L 358 274 L 588 274" data-note="Via Doddathoguru / Neeladri Rd (~4 min): Turn onto Doddathoguru Main Rd, take 3rd Cross Road into Celebrity Paradise Layout — parking available at the studio.">Via Neeladri / Doddathoguru</button>
+          </div>
+          <p class="studio-landmark-note" id="studio-route-note">From Hosur Road / NH-44 (~5 min): Take the Doddathoguru exit toward Celebrity Paradise Layout and turn onto 3rd Cross Road to reach Studio #263.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/cart-store.js"></script>
+  <script src="components/header.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="assets/js/global.js"></script>
+  <script src="assets/js/details-disclosure.js"></script>
+  <script src="assets/js/details-modal.js"></script>
+  <script src="assets/js/predictive-search.js"></script>
+  <script src="assets/js/cart-notification.js"></script>
+  <script src="assets/js/scripts.js"></script>
+  <script src="assets/js/pages.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var tabBtns = document.querySelectorAll('[data-map-tab]');
+      var illustratedPanel = document.getElementById('map-panel-illustrated');
+      var livePanel = document.getElementById('map-panel-live');
+      var liveFrame = document.getElementById('studio-live-map-frame');
+
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-map-tab');
+          tabBtns.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          if (mode === 'live') {
+            if (illustratedPanel) illustratedPanel.classList.add('hidden');
+            if (livePanel) livePanel.classList.remove('hidden');
+            if (liveFrame && !liveFrame.getAttribute('src')) {
+              liveFrame.setAttribute('src', liveFrame.getAttribute('data-src'));
+            }
+          } else {
+            if (livePanel) livePanel.classList.add('hidden');
+            if (illustratedPanel) illustratedPanel.classList.remove('hidden');
+          }
+        });
+      });
+
+      var routePills = document.querySelectorAll('[data-route]');
+      var routePath = document.getElementById('map-route-path');
+      var routeNote = document.getElementById('studio-route-note');
+      routePills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          routePills.forEach(function (p) { p.classList.remove('is-active'); });
+          pill.classList.add('is-active');
+          if (routePath) routePath.setAttribute('d', pill.getAttribute('data-route'));
+          if (routeNote) routeNote.textContent = pill.getAttribute('data-note');
+        });
+      });
+
+      var copyBtn = document.getElementById('copy-address-btn');
+      var studioAddr = '#263, 3rd Cross Road, Celebrity Paradise Layout, Doddathoguru, Electronic City Phase 1, Bangalore - 560100';
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(studioAddr).catch(function () {});
+          }
+          copyBtn.textContent = 'Address Copied';
+          copyBtn.classList.add('is-active');
+          setTimeout(function () {
+            copyBtn.textContent = 'Copy Address';
+            copyBtn.classList.remove('is-active');
+          }, 2200);
+        });
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "pushpa-design-studio",
+  "version": "1.0.0",
+  "description": "PUSHPA — The Design Studio storefront and backend API server (zero external dependencies)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "pushpa",
+    "boutique",
+    "ecommerce",
+    "bangalore",
+    "design-studio"
+  ],
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="pushpaCompactTitle">
+  <title id="pushpaCompactTitle">PUSHPA — The Design Studio</title>
+  <defs>
+    <path id="arc-top-compact" d="M 38,120 A 82,82 0 1,1 202,120" />
+    <radialGradient id="lavender-wash-compact" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#EDE4F8" />
+      <stop offset="100%" stop-color="#D8C8EC" />
+    </radialGradient>
+  </defs>
+
+  <circle cx="120" cy="120" r="115" fill="#FAF8FC" stroke="#B88B58" stroke-width="2.5" />
+  <circle cx="120" cy="120" r="108" fill="url(#lavender-wash-compact)" stroke="#B88B58" stroke-width="1.5" />
+
+  <text fill="#2B194E" font-family="Montserrat, sans-serif" font-size="19" font-weight="700" letter-spacing="10">
+    <textPath href="#arc-top-compact" startOffset="50%" text-anchor="middle">PUSHPA</textPath>
+  </text>
+
+  <g fill="none" stroke="#2B194E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="120" cy="64" r="2.8" fill="#2B194E" />
+    <path d="M 115,69 C 106,72 102,77 105,86 C 108,96 111,101 108,109 C 105,119 101,130 103,140 C 111,143 129,143 137,140 C 139,130 135,119 132,109 C 129,101 132,96 135,86 C 138,77 134,72 125,69 Z" fill="#FAF8FC" fill-opacity="0.4" />
+    <line x1="120" y1="142" x2="120" y2="167" />
+    <line x1="107" y1="167" x2="133" y2="167" />
+  </g>
+
+  <g id="sprig-left-compact" stroke="#2B194E" stroke-width="1.3" fill="none">
+    <path d="M 79,162 C 71,138 70,108 84,81" />
+    <g fill="#7A4FA3" stroke="none" opacity="0.9">
+      <ellipse cx="84" cy="81" rx="2.8" ry="5" transform="rotate(18 84 81)" />
+      <ellipse cx="77" cy="94" rx="2.8" ry="5" transform="rotate(-16 77 94)" />
+      <ellipse cx="74" cy="110" rx="2.8" ry="5" transform="rotate(18 74 110)" />
+      <ellipse cx="75" cy="126" rx="2.8" ry="5" transform="rotate(-14 75 126)" />
+    </g>
+  </g>
+  <use href="#sprig-left-compact" transform="translate(240, 0) scale(-1, 1)" />
+
+  <path d="M 34,114 L 36,120 L 42,122 L 36,124 L 34,130 L 32,124 L 26,122 L 32,120 Z" fill="#B88B58" />
+  <path d="M 206,114 L 208,120 L 214,122 L 208,124 L 206,130 L 204,124 L 198,122 L 204,120 Z" fill="#B88B58" />
+
+  <text x="120" y="191" text-anchor="middle" fill="#2B194E" font-family="'Great Vibes', 'Brush Script MT', Georgia, serif" font-style="italic" font-size="20">
+    The Design Studio
+  </text>
+  <path d="M 120,208 C 120,208 113,203 113,199.5 C 113,197.5 114.8,196 116.8,196 C 118.3,196 119.4,197 120,198.2 C 120.6,197 121.7,196 123.2,196 C 125.2,196 127,197.5 127,199.5 C 127,203 120,208 120,208 Z" fill="#B88B58" />
+</svg>

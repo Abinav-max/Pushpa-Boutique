@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html class="js" lang="en" data-theme="pushpa">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shopping Bag — PUSHPA — The Design Studio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/pushpa-favicon.svg">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('pushpa-theme') || 'pushpa';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/theme-pushpa.css">
+  <link rel="stylesheet" href="assets/css/component-list-menu.css">
+  <link rel="stylesheet" href="assets/css/component-search.css">
+  <link rel="stylesheet" href="assets/css/component-menu-drawer.css">
+  <link rel="stylesheet" href="assets/css/component-cart-notification.css">
+  <link rel="stylesheet" href="assets/css/component-cart-items.css">
+  <link rel="stylesheet" href="assets/css/component-price.css">
+  <link rel="stylesheet" href="assets/css/component-loading-overlay.css">
+  <link rel="stylesheet" href="assets/css/component-predictive-search.css">
+  <link rel="stylesheet" href="assets/css/section-footer.css">
+  <link rel="stylesheet" href="assets/css/component-list-social.css">
+</head>
+<body class="gradient">
+  <div id="site-header-mount"></div>
+
+  <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+    <section class="subpage-hero">
+      <div class="page-width cart-layout" style="padding-top:2.4rem;padding-bottom:0.8rem;">
+        <h1 class="h1 subpage-hero__title">Your Shopping Bag</h1>
+      </div>
+    </section>
+
+    <section id="cart-page-root" class="page-width cart-layout">
+      <div id="cart-empty-state" class="center hidden" style="padding:4rem 0;">
+        <h2 class="h2">Your shopping bag is currently empty.</h2>
+        <p style="margin:1.6rem 0 2.8rem;">Explore handcrafted ethnic suits, long kurtas, kaftans, and dresses.</p>
+        <a href="collection.html?category=shop-all" class="button button--primary">Continue shopping</a>
+      </div>
+
+      <div id="cart-filled-state" class="hidden">
+        <table class="cart-items">
+          <thead>
+            <tr>
+              <th colspan="2">Garment</th>
+              <th>Quantity</th>
+              <th class="right">Total</th>
+            </tr>
+          </thead>
+          <tbody id="cart-items-body"></tbody>
+        </table>
+
+        <div class="cart-summary-box">
+          <div>
+            <label for="cart-note" class="caption-with-letter-spacing" style="display:block;margin-bottom:0.8rem;">Tailoring / Gift Note</label>
+            <div class="field">
+              <textarea id="cart-note" class="field__input text-area" placeholder="Add sleeve preference, length note, or gift message..."></textarea>
+              <label class="field__label" for="cart-note">Add sleeve preference, length note, or gift message...</label>
+            </div>
+          </div>
+          <div>
+            <p style="display:flex;justify-content:space-between;margin:0 0 0.8rem;"><span>Subtotal</span><strong id="cart-subtotal">Rs. 0.00</strong></p>
+            <p style="display:flex;justify-content:space-between;margin:0 0 0.8rem;"><span>Shipping</span><span id="cart-shipping" style="text-align:right;">FREE</span></p>
+            <p style="display:flex;justify-content:space-between;margin:1.2rem 0 0;font-size:1.8rem;border-top:1px solid rgba(var(--color-foreground),0.15);padding-top:1.2rem;">
+              <strong>Estimated Total</strong><strong id="cart-total">Rs. 0.00</strong>
+            </p>
+          </div>
+        </div>
+
+        <section id="checkout" class="studio-form-card" style="margin-top:3.6rem;">
+          <h2 class="h2" style="margin-top:0;">Studio Checkout &amp; Delivery Details</h2>
+          <form id="checkout-form" class="studio-form-grid">
+            <div class="field"><input class="field__input" type="text" id="chk-name" name="name" placeholder="Full Name" required><label class="field__label" for="chk-name">Full Name</label></div>
+            <div class="field"><input class="field__input" type="email" id="chk-email" name="email" placeholder="Email Address" required><label class="field__label" for="chk-email">Email Address</label></div>
+            <div class="field"><input class="field__input" type="tel" id="chk-phone" name="phone" placeholder="Mobile Number" required><label class="field__label" for="chk-phone">Mobile Number</label></div>
+            <div class="field"><textarea class="field__input text-area" id="chk-address" name="address" placeholder="Delivery Address or Electronic City Studio Pickup" required></textarea><label class="field__label" for="chk-address">Delivery Address / Studio Pickup</label></div>
+            <div class="select">
+              <select class="select__select" name="paymentMethod" aria-label="Payment Preference">
+                <option value="UPI / QR on Confirmation">UPI / QR on Confirmation</option>
+                <option value="Card / NetBanking">Card / NetBanking</option>
+                <option value="Pay at Electronic City Bangalore Studio">Pay at Electronic City Bangalore Studio</option>
+              </select>
+              <svg aria-hidden="true" focusable="false" class="icon icon-caret" viewBox="0 0 10 6"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor"></path></svg>
+            </div>
+            <button type="submit" class="button button--primary">Place Order</button>
+          </form>
+        </section>
+      </div>
+
+      <div id="order-confirmation" class="form-feedback hidden" style="margin-top:2.4rem;" role="status"></div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/cart-store.js"></script>
+  <script src="components/header.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="assets/js/global.js"></script>
+  <script src="assets/js/details-disclosure.js"></script>
+  <script src="assets/js/details-modal.js"></script>
+  <script src="assets/js/predictive-search.js"></script>
+  <script src="assets/js/cart-notification.js"></script>
+  <script src="assets/js/scripts.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>
