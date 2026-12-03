@@ -6,7 +6,7 @@ const path = require('path');
 const crypto = require('crypto');
 
 const PORT = Number(process.env.PORT) || 3000;
-const HOST = process.env.HOST || '127.0.0.1';
+const HOST = process.env.HOST || '0.0.0.0';
 const ROOT_DIR = __dirname;
 const DB_PATH = path.join(ROOT_DIR, 'data', 'db.json');
 const SEED_DB_PATH = path.join(ROOT_DIR, 'data', 'db.seed.json');
@@ -738,8 +738,13 @@ function serveStatic(req, res, urlObj) {
   const relPath = resolveStaticPath(decodeURIComponent(urlObj.pathname));
   const safePath = path.normalize(path.join(ROOT_DIR, relPath));
 
-  // Security guard: stay strictly inside workspace root and block db.json direct reads
-  if (!safePath.startsWith(ROOT_DIR) || safePath === DB_PATH || safePath.includes(`${path.sep}reference-site${path.sep}`)) {
+  // Security guard: stay strictly inside workspace root and block db files from direct reads
+  if (
+    !safePath.startsWith(ROOT_DIR) ||
+    safePath === DB_PATH ||
+    safePath === SEED_DB_PATH ||
+    safePath.includes(`${path.sep}reference-site${path.sep}`)
+  ) {
     res.writeHead(403, { 'Content-Type': 'text/plain; charset=utf-8' });
     return res.end('Forbidden');
   }
